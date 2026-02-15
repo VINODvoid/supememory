@@ -1,12 +1,23 @@
 {
   "name": "supememory",
   "module": "index.ts",
-  "type": "module",
-  "private": true,
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
     "typescript": "^5"
-  }
+  },
+  "private": true,
+  "scripts": {
+    "dev": "bun --filter web dev",
+    "dev:web": "bun --filter web dev",
+    "dev:convex": "bun --filter web convex dev",
+    "build": "bun --filter web build",
+    "build:web": "bun --filter web build",
+    "start": "bun --filter web start",
+    "start:web": "bun --filter web start",
+    "lint": "bun --filter web lint",
+    "lint:web": "bun --filter web lint"
+  },
+  "type": "module"
 }
