@@ -166,6 +166,13 @@ Contributions are welcome! Please read the [contributing guidelines](CONTRIBUTIN
 
 ---
 
+## Contributors
+
+Special thanks to:
+- [unemployed-techie](https://github.com/unemployed-techie)
+
+---
+
 ## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
